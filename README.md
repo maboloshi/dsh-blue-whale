@@ -24,6 +24,8 @@ dsh plugin --profile web add github:starslittle/dsh-blue-whale
 
 Restart `dsh web`, then hard-refresh the browser (Ctrl+Shift+R). The skin is **on by default**.
 
+Compatible with DSH 0.1, 0.2, and 0.3 (`@deepseek-ai/dsh` `>=0.1.0-rc.6 <0.4.0-0`). Tested on 0.2.3-alpha.4 and 0.3.0-rc.1.
+
 Open **Settings → General → Blue Whale**. A green dot means it is on. **Turn off** matches the stock capsule control; **Turn on** is the blue fill.
 
 ## Check that it loaded

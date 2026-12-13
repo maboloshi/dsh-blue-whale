@@ -24,6 +24,8 @@ dsh plugin --profile web add github:starslittle/dsh-blue-whale
 
 重启 `dsh web`，再硬刷新浏览器（Ctrl+Shift+R）。默认开启。
 
+兼容 DSH 0.1 / 0.2 / 0.3（`@deepseek-ai/dsh` `>=0.1.0-rc.6 <0.4.0-0`），已在 0.2.3-alpha.4 与 0.3.0-rc.1 上实测。
+
 打开 **设置 → 通用 → 蓝鲸**。标题旁绿点表示已开启。**关闭** 和自带「排队发送」同一颗胶囊；**打开** 是蓝底白字。
 
 ## 装完怎么验
